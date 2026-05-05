@@ -1,0 +1,22 @@
+using System;
+using System.Collections.Generic;
+
+class Program
+{
+    static void Main()
+    {
+        List<string> coluna = new List<string>()
+        {
+            "Item 1",
+            "Item 2",
+            "Item 3"
+        };
+
+        Console.WriteLine("Conteúdo da coluna:");
+
+        foreach (var item in coluna)
+        {
+            Console.WriteLine(item);
+        }
+    }
+}
